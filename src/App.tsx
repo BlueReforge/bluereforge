@@ -35,7 +35,7 @@ function GameDetailRoute() {
 
 function HomeContent() {
     const { data: hero } = useSectionObject<HeroContentData>("hero");
-    const [introLocked, setIntroLocked] = useState(() => Date.now() < new Date(2027, 0, 1, 0, 0, 0, 0).getTime());
+    const [, setIntroLocked] = useState(() => Date.now() < new Date(2027, 0, 1, 0, 0, 0, 0).getTime());
 
     return (
         <>
