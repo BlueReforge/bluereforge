@@ -1,0 +1,43 @@
+{
+  "data": {
+    "backgroundAlt": "cosmic-nebula-space-background",
+    "backgroundSrc": "/uploads/media-1798593241-B7Alc4xI.webp",
+    "ctaHref": "features",
+    "ctaLabel": "notre technologie",
+    "description": "Nous développons nos propres outils et technologies pour donner vie à nos univers — des pipelines de rendu avancés aux systèmes de gameplay sur mesure et environnements pilotés par l'IA.",
+    "eyebrow": "notre technologie",
+    "headlineLines": [
+      "conçue pour les",
+      "mondes de demain."
+    ],
+    "items": [
+      {
+        "iconType": "library",
+        "iconValue": "game-icons:spinning-sword",
+        "subtitle": "ergergergerg",
+        "title": "azdazdazfd"
+      },
+      {
+        "iconType": "library",
+        "iconValue": "game-icons:axe-sword",
+        "subtitle": "ergergergerg",
+        "title": "azdazdazfd"
+      },
+      {
+        "iconType": "library",
+        "iconValue": "game-icons:sword-spade",
+        "subtitle": "ergergergerg",
+        "title": "azdazdazfd"
+      },
+      {
+        "iconType": "library",
+        "iconValue": "game-icons:pointy-sword",
+        "subtitle": "ergergergerg",
+        "title": "azdazdazfd"
+      }
+    ]
+  },
+  "section": "section5",
+  "updatedAt": "2026-12-30T01:14:02.522499600+00:00",
+  "updatedBy": "driplyer"
+}

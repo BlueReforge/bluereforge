@@ -1,0 +1,16 @@
+{
+  "data": {
+    "backgroundSrc": "https://www.youtube.com/watch?v=pvAJ6NnPdMA",
+    "backgroundType": "youtube",
+    "description": "Nous sommes un studio indépendant de développement de jeux vidéo qui crée des univers immersifs, des personnages inoubliables et des expériences conçues pour être vécues !",
+    "headlineLines": [
+      "nous forgeons de",
+      "nouvelles expériences",
+      "chaque jour"
+    ],
+    "videoPosterSrc": ""
+  },
+  "section": "hero",
+  "updatedAt": "2026-12-26T00:43:33.776516300+00:00",
+  "updatedBy": "driplyer"
+}

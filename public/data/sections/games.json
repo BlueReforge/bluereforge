@@ -1,0 +1,147 @@
+{
+  "data": {
+    "games": [
+      {
+        "backgroundAlt": "test game",
+        "backgroundKind": "image",
+        "backgroundSrc": "/uploads/media-1798678655-N4t9FBTB.webp",
+        "copyright": {
+          "allowOpenSource": false,
+          "holder": "BlueReforge Studios",
+          "notice": "Ce jeu, ses illustrations, vidéos, identifiants et métadonnées sont la propriété exclusive du studio. Toute revendication non autorisée, extraction, retransmission, revente ou réutilisation open-source / publique est strictement interdite.",
+          "year": "2026"
+        },
+        "createdAt": "2026-12-31T00:57:07.798Z",
+        "description": "iejrhgierjhgoquhdbogfuqboerzgfqoedjfgoqiuergfjqreougijhqberpoigjhbqsdhjbfoizhjebfpijzhebndpfjQBNSPIDJfnpiQSJEbhfpiSJUNGPIJUHBFDSPigujNPHUJHPOGfiNHSEPFJHSIEUFhPOISJEHfoiSNJDpgieqsbhrgiujqnouergqerzngfpqzjengpfiujhqSPdgjqiurgqnpjregqiudsfngpijWNDSipgujqpreiojghqisudhgfpiqurhgiqurpiugqhpreuhgpqer",
+        "eyebrow": "qizuerhfopqer",
+        "gallery": [
+          {
+            "caption": "2026-02-14_03.26.49",
+            "id": "media-1798678675878",
+            "kind": "image",
+            "posterSrc": "",
+            "src": "/uploads/media-1798678675-UCFKHYAE.webp"
+          },
+          {
+            "caption": "circuit_generator",
+            "id": "media-1798678680455",
+            "kind": "image",
+            "posterSrc": "",
+            "src": "/uploads/media-1798678680-zV78ylMR.webp"
+          },
+          {
+            "caption": "cosmic-nebula-space-background",
+            "id": "media-1798678685645",
+            "kind": "image",
+            "posterSrc": "",
+            "src": "/uploads/eff.webp"
+          },
+          {
+            "caption": "genshin impact 01",
+            "id": "media-1798678688639",
+            "kind": "image",
+            "posterSrc": "",
+            "src": "/uploads/media-1798678688-dGyPFdjJ.webp"
+          },
+          {
+            "caption": "genshin impact 02",
+            "id": "media-1798678691134",
+            "kind": "image",
+            "posterSrc": "",
+            "src": "/uploads/media-1798678691-6T6uBbOr.webp"
+          },
+          {
+            "caption": "genshin impact 03",
+            "id": "media-1798678693620",
+            "kind": "image",
+            "posterSrc": "",
+            "src": "/uploads/media-1798678693-tUu3q1hG.webp"
+          },
+          {
+            "caption": "snowy-mountain-peaks-against-blue-sky",
+            "id": "media-1798678699508",
+            "kind": "image",
+            "posterSrc": "",
+            "src": "/uploads/media-1798678699-tKBT77kP.webp"
+          },
+          {
+            "caption": "genshin impact 04",
+            "id": "media-1798678701884",
+            "kind": "image",
+            "posterSrc": "",
+            "src": "/uploads/media-1798678701-ILF6Bp8A.webp"
+          },
+          {
+            "caption": "Capture d’écran 2026-12-27 212251",
+            "id": "media-1798678704524",
+            "kind": "image",
+            "posterSrc": "",
+            "src": "/uploads/media-1798678704-33t5bDqu.webp"
+          }
+        ],
+        "genre": "iqezujrpier",
+        "id": "game-1798678627798",
+        "platforms": [
+          "pc",
+          "playstation",
+          "xbox",
+          "switch",
+          "android",
+          "ios"
+        ],
+        "release": "2025",
+        "slug": "test-game",
+        "stores": [
+          {
+            "accountNote": "",
+            "separateBackendAccount": false,
+            "store": "steam",
+            "url": "zefzef"
+          },
+          {
+            "accountNote": "",
+            "separateBackendAccount": false,
+            "store": "epic",
+            "url": "zefzef"
+          },
+          {
+            "accountNote": "",
+            "separateBackendAccount": false,
+            "store": "nintendo_eshop",
+            "url": "zefzefz"
+          },
+          {
+            "accountNote": "Backend et gestion de compte indépendants.",
+            "separateBackendAccount": true,
+            "store": "native",
+            "url": "zefzef"
+          }
+        ],
+        "subtitle": "ieujrgfer",
+        "systemRequirements": {
+          "minimum": {
+            "cpu": "jzhefoze",
+            "gpu": "zeijfnzie",
+            "memory": "zjnefzje",
+            "notes": "",
+            "os": "zjefz",
+            "storage": "ijzenfzije"
+          },
+          "recommended": {
+            "cpu": "zijenfizenfi",
+            "gpu": "zjenfizjen",
+            "memory": "gfjzeifj",
+            "notes": "",
+            "os": "zijezijer",
+            "storage": "ijndfi"
+          }
+        },
+        "title": "test game",
+        "wallpaperSrc": "/uploads/media-1798678657-AunEU4yH.webp"
+      }
+    ]
+  },
+  "section": "games",
+  "updatedAt": "2026-12-31T01:30:34.026777800+00:00",
+  "updatedBy": "driplyer"
+}

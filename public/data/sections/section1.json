@@ -1,0 +1,61 @@
+{
+  "data": {
+    "sectionLabel": "",
+    "slides": [
+      {
+        "backgroundAlt": "test game",
+        "backgroundSrc": "/uploads/media-1798678655-N4t9FBTB.webp",
+        "eyebrow": "qizuerhfopqer",
+        "gameSlug": "test-game",
+        "genre": "iqezujrpier",
+        "id": "01",
+        "platforms": [
+          "pc",
+          "playstation",
+          "xbox",
+          "switch",
+          "android",
+          "ios"
+        ],
+        "release": "2025",
+        "title": "test game"
+      },
+      {
+        "backgroundAlt": "",
+        "backgroundSrc": "",
+        "eyebrow": "",
+        "gameSlug": "",
+        "genre": "",
+        "id": "02",
+        "platforms": [],
+        "release": "",
+        "title": ""
+      },
+      {
+        "backgroundAlt": "",
+        "backgroundSrc": "",
+        "eyebrow": "",
+        "gameSlug": "",
+        "genre": "",
+        "id": "03",
+        "platforms": [],
+        "release": "",
+        "title": ""
+      },
+      {
+        "backgroundAlt": "",
+        "backgroundSrc": "",
+        "eyebrow": "",
+        "gameSlug": "",
+        "genre": "",
+        "id": "04",
+        "platforms": [],
+        "release": "",
+        "title": ""
+      }
+    ]
+  },
+  "section": "section1",
+  "updatedAt": "2026-12-31T01:30:34.081784500+00:00",
+  "updatedBy": "driplyer"
+}

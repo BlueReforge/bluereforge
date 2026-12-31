@@ -1,0 +1,38 @@
+{
+  "data": {
+    "ctaHref": "minecraft",
+    "ctaLabel": "nos créations",
+    "description": "Nous créons des expériences immersives qui vous accompagnent — bien après avoir posé la manette.",
+    "eyebrow": "de nouvelles expériences minecraft",
+    "headline": "bien plus que des jeux.",
+    "pillars": [
+      {
+        "description": "azdazd",
+        "iconType": "library",
+        "iconValue": "game-icons:dripping-sword",
+        "title": "azdazd"
+      },
+      {
+        "description": "azdazd",
+        "iconType": "library",
+        "iconValue": "lucide:bot-check",
+        "title": "azdazd"
+      },
+      {
+        "description": "azdazd",
+        "iconType": "library",
+        "iconValue": "lucide:book-open-check",
+        "title": "azdazd"
+      },
+      {
+        "description": "azdazd",
+        "iconType": "library",
+        "iconValue": "lucide:calendar-check",
+        "title": "azdazda"
+      }
+    ]
+  },
+  "section": "section3",
+  "updatedAt": "2026-12-30T01:01:30.221833300+00:00",
+  "updatedBy": "driplyer"
+}

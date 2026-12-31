@@ -1,0 +1,52 @@
+{
+  "data": {
+    "backgroundAlt": "",
+    "backgroundSrc": "/uploads/img",
+    "cards": [
+      {
+        "gameSlug": "",
+        "iconType": "library",
+        "iconValue": "game-icons:pointy-sword",
+        "imageSrc": "/uploads/img1",
+        "meta": "2025",
+        "subtitle": "uyzefozepofrthrthrthrthrthrthrthhhhhhhhhh",
+        "title": "testhrhrrthrthr"
+      },
+      {
+        "gameSlug": "",
+        "iconType": "library",
+        "iconValue": "",
+        "imageSrc": "/uploads/media-1798561088-GwDRgOC0.webp",
+        "meta": "2024",
+        "subtitle": "uyzefozepofrthrthrthrthrthrthrthhhhhhhhhh",
+        "title": "testrthrthrthr"
+      },
+      {
+        "gameSlug": "",
+        "iconType": "library",
+        "iconValue": "",
+        "imageSrc": "/uploads/media-1798561083-cwgh8B4y.webp",
+        "meta": "2023",
+        "subtitle": "uyzefozepofrthrthrthrthrthrthrthhhhhhhhhh",
+        "title": "testrthrthrth"
+      },
+      {
+        "gameSlug": "",
+        "iconType": "library",
+        "iconValue": "",
+        "imageSrc": "/uploads/media-1798561085-A85KTYUn.webp",
+        "meta": "2020",
+        "subtitle": "uyzefozepofrthrthrthrthrthrthrthhhhhhhhhh",
+        "title": "testrthrthrth"
+      }
+    ],
+    "ctaHref": "features",
+    "ctaLabel": "notre technologie",
+    "description": "Nous créons des expériences immersives qui vous accompagnent — bien après avoir posé la manette.",
+    "eyebrow": "autres jeux",
+    "headline": "bien plus que des jeux."
+  },
+  "section": "section4",
+  "updatedAt": "2026-12-29T16:23:56.366386600+00:00",
+  "updatedBy": "driplyer"
+}
