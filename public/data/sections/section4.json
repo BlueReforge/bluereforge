@@ -1,43 +1,43 @@
 {
   "data": {
     "backgroundAlt": "",
-    "backgroundSrc": "/uploads/img",
+    "backgroundSrc": "/uploads/media-1798755707-VJ82LfnI.webp",
     "cards": [
       {
         "gameSlug": "",
         "iconType": "library",
         "iconValue": "game-icons:pointy-sword",
-        "imageSrc": "/uploads/img1",
+        "imageSrc": "/uploads/media-1798755714-7kEtF3c6.webp",
         "meta": "2025",
-        "subtitle": "uyzefozepofrthrthrthrthrthrthrthhhhhhhhhh",
-        "title": "testhrhrrthrthr"
+        "subtitle": "lorem ipsum",
+        "title": "lorem ipsum"
       },
       {
         "gameSlug": "",
         "iconType": "library",
         "iconValue": "",
-        "imageSrc": "/uploads/media-1798561088-GwDRgOC0.webp",
+        "imageSrc": "/uploads/media-1798755716-eUlfCfwa.webp",
         "meta": "2024",
-        "subtitle": "uyzefozepofrthrthrthrthrthrthrthhhhhhhhhh",
-        "title": "testrthrthrthr"
+        "subtitle": "lorem ipsum",
+        "title": "lorem ipsum"
       },
       {
         "gameSlug": "",
         "iconType": "library",
         "iconValue": "",
-        "imageSrc": "/uploads/media-1798561083-cwgh8B4y.webp",
+        "imageSrc": "/uploads/media-1798755718-QpJjtQTz.webp",
         "meta": "2023",
-        "subtitle": "uyzefozepofrthrthrthrthrthrthrthhhhhhhhhh",
-        "title": "testrthrthrth"
+        "subtitle": "lorem ipsum",
+        "title": "lorem ipsum"
       },
       {
         "gameSlug": "",
         "iconType": "library",
         "iconValue": "",
-        "imageSrc": "/uploads/media-1798561085-A85KTYUn.webp",
+        "imageSrc": "/uploads/media-1798755720-qJ9dQnzJ.webp",
         "meta": "2020",
-        "subtitle": "uyzefozepofrthrthrthrthrthrthrthhhhhhhhhh",
-        "title": "testrthrthrth"
+        "subtitle": "lorem ipsum",
+        "title": "lorem ipsum"
       }
     ],
     "ctaHref": "features",
@@ -47,6 +47,6 @@
     "headline": "bien plus que des jeux."
   },
   "section": "section4",
-  "updatedAt": "2026-12-29T16:23:56.366386600+00:00",
+  "updatedAt": "2026-12-31T22:22:19.328790200+00:00",
   "updatedBy": "driplyer"
 }

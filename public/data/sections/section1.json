@@ -4,10 +4,10 @@
     "slides": [
       {
         "backgroundAlt": "test game",
-        "backgroundSrc": "/uploads/media-1798678655-N4t9FBTB.webp",
-        "eyebrow": "qizuerhfopqer",
+        "backgroundSrc": "/uploads/media-1798755665-EtYwJzTG.webp",
+        "eyebrow": "lorem ipsum",
         "gameSlug": "test-game",
-        "genre": "iqezujrpier",
+        "genre": "lorem ipsum",
         "id": "01",
         "platforms": [
           "pc",
@@ -21,15 +21,22 @@
         "title": "test game"
       },
       {
-        "backgroundAlt": "",
-        "backgroundSrc": "",
-        "eyebrow": "",
-        "gameSlug": "",
-        "genre": "",
+        "backgroundAlt": "test game",
+        "backgroundSrc": "/uploads/media-1798755545-HefyoeZb.webp",
+        "eyebrow": "lorem ipsum",
+        "gameSlug": "lorem-ipsum",
+        "genre": "iqezujrpier",
         "id": "02",
-        "platforms": [],
-        "release": "",
-        "title": ""
+        "platforms": [
+          "pc",
+          "playstation",
+          "xbox",
+          "switch",
+          "android",
+          "ios"
+        ],
+        "release": "2026",
+        "title": "lorem ipsum"
       },
       {
         "backgroundAlt": "",
@@ -56,6 +63,6 @@
     ]
   },
   "section": "section1",
-  "updatedAt": "2026-12-31T01:30:34.081784500+00:00",
+  "updatedAt": "2026-12-31T22:21:19.154619400+00:00",
   "updatedBy": "driplyer"
 }

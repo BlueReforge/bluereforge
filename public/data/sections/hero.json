@@ -1,6 +1,6 @@
 {
   "data": {
-    "backgroundSrc": "/uploads/media.png",
+    "backgroundSrc": "/uploads/media-1798755471-8UMua5o9.webp",
     "backgroundType": "image",
     "description": "Nous sommes un studio indépendant de développement de jeux vidéo qui crée des univers immersifs, des personnages inoubliables et des expériences conçues pour être vécues !",
     "headlineLines": [
@@ -11,6 +11,6 @@
     "videoPosterSrc": ""
   },
   "section": "hero",
-  "updatedAt": "2026-12-31T16:49:32.132959400+00:00",
+  "updatedAt": "2026-12-31T22:17:52.525568600+00:00",
   "updatedBy": "driplyer"
 }
