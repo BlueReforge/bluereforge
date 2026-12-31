@@ -23,7 +23,7 @@ import { HudSkeletonCard } from "../../components/hudReveal";
 import { authLogin, authLogout, authMe, BackendOfflineError, checkBackendHealth, fetchGamesList, fetchSectionLive, getSessionMeta, getWsUrl, type HomeSectionKey, type PageSectionKey, type SectionKey, type StaffUser } from "../../lib/studioApi";
 import { ErrorPage } from "./errorPage.tsx";
 import type { SectionMeta } from "../../layouts/adminDashboard/types";
-import { HeroEditor } from "../../layouts/adminDashboard/home/HeroEditor";
+import { HeroEditor } from "../../layouts/adminDashboard/home/heroEditor";
 import { Section1Editor } from "../../layouts/adminDashboard/home/Section1Editor";
 import { Section2Editor } from "../../layouts/adminDashboard/home/Section2Editor";
 import { Section3Editor } from "../../layouts/adminDashboard/home/Section3Editor";
