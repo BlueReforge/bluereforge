@@ -24,6 +24,8 @@ import type {HeroContentData} from "../lib/studioApi.ts";
 import { useSectionObject } from "../hooks/useSectionObject.ts";
 import {ErrorPage} from "./pages/errorPage.tsx";
 import {GameSlugRoute} from "./pages/games/gameSlugRoute.tsx";
+import {NewYearOverlay} from "../components/newYearOverlay.tsx";
+import {useState} from "react";
 
 function GameDetailRoute() {
     const { slug } = useParams();
@@ -33,9 +35,11 @@ function GameDetailRoute() {
 
 function HomeContent() {
     const { data: hero } = useSectionObject<HeroContentData>("hero");
+    const [, setIntroLocked] = useState(() => Date.now() < new Date(2027, 0, 1, 0, 0, 0, 0).getTime());
 
     return (
         <>
+            <NewYearOverlay onIntroStateChange={setIntroLocked} />
             <div id="hero" className={"max-w-full overflow-x-clip"}>
                 <Hero backgroundSrc={hero?.backgroundSrc ?? ""} backgroundType={hero?.backgroundType ?? "image"} videoPosterSrc={hero?.videoPosterSrc} headlineLines={hero?.headlineLines ?? []} description={hero?.description ?? ""}/>
             </div>
